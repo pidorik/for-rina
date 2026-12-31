@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Новым Годом! Риночек! </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles_warm.css">
+</head>
+<body>
+
+    <canvas id="snow-canvas"></canvas>
+
+    <nav>
+        <a href="#horses">Лошадки</a>
+        <a href="#foxes">Лисички</a>
+        <a href="#deer">Олени</a>
+        <a href="#rabbits">Кролики</a>
+    </nav>
+
+    <header>
+        <span class="badge">С Новым Годом еще раз! </span>
+        <h1> Немного фактов о том, почему ты особенная</h1>
+        <p class="subtitle">В природе есть удивительные создания, в повадках и красоте которых я каждый раз узнаю тебя. Mein Herz gehört dir. </p>
+        <a href="#horses" class="scroll-btn"> ЖМИ жми жми </a>
+    </header>
+
+    <main>
+
+        <!-- ЛОШАДКИ -->
+        <section id="horses" class="animal-section">
+            <div class="section-intro">
+                <h2>Лошадки</h2>
+                <p>Про природную грацию, теплое сердце, рядом с которым всегда спокойно.</p>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/horse1.jpg"</div>
+                </div>
+                <div class="fact-body">
+                    <h3>Самые большие и выразительные глаза</h3>
+                    <p>У лошадей самые большие глаза среди всех наземных млекопитающих. Они расположены так, что дают почти круговой обзор — на 350 градусов, а длинные пушистые ресницы бережно защищают их от ветра и снега.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твои выразительные, прекрасные глаза, в которых можно утонуть, и про умение тонко чувствовать и замечать все вокруг.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/horse2.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Потрясающая эмпатия и память на добро</h3>
+                    <p>Лошади способны безошибочно считывать настроение по выражению лица и тембру голоса человека. Если кто-то рядом грустит, лошадь может подойти, тихонько фыркнуть и положить голову на плечо, чтобы поддержать. При этом они годами помнят тех, кто относился к ним с теплотой.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою чуткость, верность и ту самую душевную теплоту, рядом с которой всегда становится спокойно и уютно.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/horse3.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Умеют искренне «улыбаться»</h3>
+                    <p>Когда лошадь улавливает приятный или необычный запах, она забавно вытягивает шею и подворачивает верхнюю губу (ученые называют это реакцией Флемена). Со стороны кажется, что она широко и заразительно улыбается.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твоё умение искренне радоваться мелочам и твой смех, который запоминается настолько, что переодически снится мне. </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/horse4.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Огромное сердце и легкий шаг</h3>
+                    <p>Сердце лошади весит около 4–5 килограммов, а дышат они исключительно носом. Это делает их невероятно выносливыми, грациозными и благородными созданиями, которые привыкли красиво двигаться только вперёд.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою внутреннюю силу и лёгкую, уверенную походку в жизни.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЛИСИЧКИ -->
+        <section id="foxes" class="animal-section">
+            <div class="section-intro">
+                <h2>Лисички</h2>
+                <p>Про яркую индивидуальность, звонкий смех и умение создавать уют.</p>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/fox1.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Настоящие «котопсы» с мягкой грацией</h3>
+                    <p>Хотя лисы относятся к семейству псовых, по повадкам они вылитые кошки: умеют лазать по деревьям, аккуратно умываются лапками и даже мурлыкают, когда им хорошо. А их роскошный пушистый хвост зимой превращается в тёплое одеяло, согревающее нос во сне.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твои бесконечно красивые волосы и умение создавать вокруг себя атмосферу тепла и уюта одним своим видом.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/fox2.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Внутренний магнитный компас</h3>
+                    <p>Зимой лиса слышит малейший шорох даже под толстым слоем снега. Чтобы точно рассчитать траекторию, она настраивается и совершает свой знаменитый, невероятно милый прыжок «рыбкой» прямо в сугроб.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою потрясающую интуицию и легкость, с которой тебе удаётся находить выход из любой ситуации.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/fox3.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Более 40 мелодичных звуков</h3>
+                    <p>В арсенале лисиц есть не только тявканье, но и смешной визг, кудахтанье и звуки, поразительно похожие на заливистый человеческий смех — так они общаются, когда играют и искренне радуются.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твой звонкий смех, чувство юмора и то, что с тобой никогда не бывает скучно.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                     <img src="images/fox4.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Верные и трогательные однолюбы</h3>
+                    <p>Лисы очень привязываются к своей паре, часто сохраняя верность на всю жизнь, нежно ухаживают друг за другом и с невероятной заботой растят малышей, принося им лучшие вкусности.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою преданность и умение по-настоящему ценить близких людей.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОЛЕНИ -->
+        <section id="deer" class="animal-section">
+            <div class="section-intro">
+                <h2>Олени</h2>
+                <p>Про утонченность и внутренний свет, который согревает в любую погоду.</p>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/deer1.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Глаза, меняющие цвет по сезонам</h3>
+                    <p>Северный олень — единственное млекопитающее на планете, у которого летом глаза золотисто-медовые, а к зиме становятся глубокого синего цвета. Так природа помогает им улавливать в тысячу раз больше света в полярных сумерках.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твой завораживающий взгляд, который умеет находить свет даже в самые пасмурные и холодные дни.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/deer2.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Трогательные «меховые» носы и бархат</h3>
+                    <p>В отличие от других оленей, нос северного оленя полностью покрыт мягкой, тёплой шерстью, чтобы не мёрзнуть на морозе. А молодые рожки покрыты нежным пушком, из-за чего они на ощупь совсем как плюшевые.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою нежностьть и особый шарм, к которому всегда хочется тянуться.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/deer3.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Мини-олени пуду размером с кошку</h3>
+                    <p>В природе существуют самые маленькие олени в мире — пуду: их рост всего около 35 сантиметров, а весят они как небольшой котик. У них круглые чёрные глазки-бусинки, а от радости или волнения они забавно тявкают, как щенки.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою миловидность, изящество и ту самую трогательную хрупкость, которую хочется оберегать.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/deer4.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Шуба с воздушной прослойкой тепла</h3>
+                    <p>Каждая шерстинка в шубе северного оленя внутри полая, как тонкая трубочка, заполненная воздухом. Это удерживает тепло лучше любого пуховика, позволяя им чувствовать себя уютно даже в самый сильный мороз.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твоё умение оставаться собой в любую погоду и внутреннее тепло, которое так хорошо согревает .</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КРОЛИКИ -->
+        <section id="rabbits" class="animal-section">
+            <div class="section-intro">
+                <h2>Кролики</h2>
+                <p>Про искреннюю радость, нежность, милые привычки и умение наслаждаться каждым моментом.</p>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/rabbit1.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Танец счастья в воздухе</h3>
+                    <p>Когда кролик чувствует себя в полной безопасности и по-настоящему счастлив, он делает забавный трюк «бинки»: высоко подпрыгивает в воздух, смешно скручивается в полёте и дрыгает лапками. Это самый искренний танец радости в мире природы.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою легкость на подъём, искренний восторг и умение радоваться жизни так, что хочется улыбаться вместе с тобой.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/rabbit2.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Тихонько «мурлыкают» от удовольствия</h3>
+                    <p>Когда кролика гладят и ему очень хорошо, он начинает нежно и тихонько поскрипывать зубками. Это звучит как мягкое кошачье мурчание — главный знак полного доверия, спокойствия и нежности.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твою мягкость.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                   <img src="images/rabbit3.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Бархатные ушки с обзором на 180 градусов</h3>
+                    <p>Кролики умеют поворачивать каждое ухо независимо друг от друга, улавливая малейшие оттенки звуков. А ещё через уши они регулируют температуру тела, поэтому они всегда очень тёплые и мягкие на ощупь.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твои милые черты лица, внимательность к деталям и умение слышать и понимать людей с полуслова.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <div class="fact-photo">
+                    <img src="images/rabbit4.jpg">
+                </div>
+                <div class="fact-body">
+                    <h3>Уютные сны и любовь к сладкому</h3>
+                    <p>В домашнем уюте кролики смешно и трогательно заваливаются на бок, вытянув лапки, полностью доверяя миру вокруг. А из всей еды они больше всего обожают сладкие ягоды и фрукты — настоящие сладкоежки.</p>
+                    <button class="assoc-toggle" onclick="toggleAssoc(this)"> Почему это о тебе</button>
+                    <div class="assoc-box">
+                        <div class="assoc-content">Это про твои забавные мелкие привычки. </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>С Новым Годом! </h2>
+        <p>Пусть в новом году рядом всегда будут тепло, уют, поводы для искренних улыбок и люди, которые ценят каждую твою черту так же сильно, как я. Ich bin verliebt in dich. </p>
+        <button class="reveal-all-btn" onclick="revealAll()">Открыть все заметки сразу </button>
+    </footer>
+
+    <script>
+        function toggleAssoc(btn) {
+            btn.classList.toggle('active');
+            const box = btn.nextElementSibling;
+            box.classList.toggle('open');
+            btn.innerHTML = box.classList.contains('open') ? ' Скрыть заметку' : ' Почему это о тебе';
+        }
+
+        function revealAll() {
+            document.querySelectorAll('.assoc-toggle').forEach(btn => {
+                btn.classList.add('active');
+                btn.innerHTML = ' Скрыть заметку';
+            });
+            document.querySelectorAll('.assoc-box').forEach(box => {
+                box.classList.add('open');
+            });
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.fact-row').forEach(row => {
+            observer.observe(row);
+        });
+
+        const canvas = document.getElementById('snow-canvas');
+        const ctx = canvas.getContext('2d');
+        let width, height, particles;
+
+        function initSnow() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+            particles = Array.from({ length: 48 }, () => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                r: Math.random() * 2.2 + 0.8,
+                speedY: Math.random() * 0.6 + 0.25,
+                speedX: (Math.random() - 0.5) * 0.35,
+                opacity: Math.random() * 0.45 + 0.15
+            }));
+        }
+
+        function drawSnow() {
+            ctx.clearRect(0, 0, width, height);
+            particles.forEach(p => {
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(242, 234, 167, ${p.opacity})`;
+                ctx.fill();
+
+                p.y += p.speedY;
+                p.x += p.speedX;
+
+                if (p.y > height) p.y = -5;
+                if (p.x > width) p.x = 0;
+                if (p.x < 0) p.x = width;
+            });
+            requestAnimationFrame(drawSnow);
+        }
+
+        window.addEventListener('resize', initSnow);
+        initSnow();
+        drawSnow();
+    </script>
+</body>
+</html>
